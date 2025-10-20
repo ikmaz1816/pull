@@ -14,6 +14,26 @@ git log --oneline
 #to track the files 
 git add fileName
 
+#to add file to stash
+git stash
+
+#to know the path
+pwd
+
+#to make directory
+mkdir
+
+#to remove directory
+rmdir
+
+#to create fie
+touch file name
+
+#to modify fie
+vi fie name
+#git stash pop
+to remove file from stash
+
 #to add all the files
 git add .
 
@@ -35,7 +55,7 @@ git revert head
 #to revert without head
 git reset --force commitId 
 
-#If you have file with spaces write the file in double quote
+#If you have file with spaces write the file in single quote
 
 #to check diff with previous commit and untracked file 
 git diff 
